@@ -37,6 +37,10 @@ docs/         fuentes oficiales, pruebas en celular, paquete de revisión del En
 
 Reglas: dinero siempre en centavos enteros, tiempos en epoch ms; las cifras legales salen de `tax_rules` (con fuente y fecha), nunca hardcodeadas. Toda regla nueva va en migración **y** en `src/data/seed/rules.json`.
 
+## Diseño
+
+- Sistema de diseño en `DESIGN.md` (colores con hex, Inter, espaciado, radios, sombras, botones y contrastes pendientes). Ningún color ni tamaño fuera de ese archivo.
+
 ## Datos sensibles
 
 - `.env.production` está commiteado a propósito (solo URL y llave anon pública). Aun así, no pasarlo a OpenCode.
